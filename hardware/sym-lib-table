@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "NestBOT")(type "KiCad")(uri "${KIPRJMOD}/NestBOT.kicad_sym")(options "")(descr ""))
+)

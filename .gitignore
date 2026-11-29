@@ -1,0 +1,12 @@
+*-backups/
+fp-info-cache
+*.kicad_prl
+*.lck
+*.bak
+*~
+.DS_Store
+Thumbs.db
+.pio/
+.vscode/
+*.bin
+*.elf
